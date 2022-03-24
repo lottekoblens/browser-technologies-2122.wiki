@@ -25,3 +25,9 @@ Zonder afbeeldingen ziet het er zo uit:
 
 * Alt-teksten toevoegen
 * Een hele goede beschrijving toevoegen van het verblijf, zodat mensen er zelf een beeld bij kunnen creëren.
+
+## 2. Custom fonts uitzetten
+
+### Hoe doe je dit?
+
+1. Download in Chrome de extensie Disable Web Fonts via [deze link](https://chrome.google.com/webstore/detail/disable-web-fonts/olmabeadgbpmhllgdkemfdnmkngkbkeg/related).
