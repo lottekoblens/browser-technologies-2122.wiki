@@ -1,3 +1,5 @@
+Voor deze opdracht ga ik bekijken hoe ik het web kan breken. Hiervoor ga ik voor 2 features bekijken wat voor impact het heeft als ik dit uitzet op de website van airbnb. De 2 features die ik ga bekijken zijn: Afbeeldingen uitzetten en Custom fonts uitzetten.
+
 ## 1. Afbeeldingen uitzetten
 
 ### Hoe doe je dit?
