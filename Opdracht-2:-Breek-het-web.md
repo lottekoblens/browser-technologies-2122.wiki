@@ -21,7 +21,7 @@ Zonder afbeeldingen ziet het er zo uit:
 
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/geen.png" alt="Website zonder afbeeldingen" width="700">
 
-### Oplossing
+### Hoe kan je het oplossen?
 
 * Alt-teksten toevoegen
 * Een hele goede beschrijving toevoegen van het verblijf, zodat mensen er zelf een beeld bij kunnen creëren.
