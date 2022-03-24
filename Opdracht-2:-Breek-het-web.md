@@ -10,3 +10,13 @@
 
 3. Blokkeer de afbeeldingen
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/instellingen.png" alt="Instellingen pagina" width="700">
+
+### Hoe ziet het eruit?
+
+Als je de afbeeldingen aan hebt staan ziet het er als volgt uit:
+
+<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/met.png" alt="Website met afbeeldingen" width="700">
+
+Zonder afbeeldingen ziet het er zo uit:
+
+<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/geen.png" alt="Website zonder afbeeldingen" width="700">
