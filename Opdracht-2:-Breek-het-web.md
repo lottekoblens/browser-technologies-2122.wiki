@@ -1,4 +1,4 @@
-Voor deze opdracht ga ik bekijken hoe ik het web kan breken. Hiervoor ga ik voor 2 features bekijken wat voor impact het heeft als ik dit uitzet op de website van airbnb. De 2 features die ik ga bekijken zijn: Afbeeldingen uitzetten en Custom fonts uitzetten.
+Voor deze opdracht ga ik bekijken hoe ik het web kan breken. Hiervoor ga ik voor 2 features bekijken wat voor impact het heeft als ik dit uitzet op de website van Airbnb. De 2 features die ik ga bekijken zijn: Afbeeldingen uitzetten en Custom fonts uitzetten.
 
 ## 1. Afbeeldingen uitzetten
 
@@ -35,3 +35,8 @@ Je ziet dat alle afbeeldingen van het verblijf geen alt-tekst hebben, waardoor d
 ### Hoe doe je dit?
 
 1. Download in Chrome de extensie Disable Web Fonts via [deze link](https://chrome.google.com/webstore/detail/disable-web-fonts/olmabeadgbpmhllgdkemfdnmkngkbkeg/related).
+2. Kijk of er iets verandert wanneer je de custom fonts met de extensie uitzet.
+
+### Hoe ziet het eruit?
+
+Wanneer ik de extensie gebruik verandert er verder niks op de website. Daarom denk ik dat er geen custom fonts worden gebruikt op de website van Airbnb.
