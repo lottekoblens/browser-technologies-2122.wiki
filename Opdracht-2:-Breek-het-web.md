@@ -21,6 +21,8 @@ Zonder afbeeldingen ziet het er zo uit:
 
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/geen.png" alt="Website zonder afbeeldingen" width="700">
 
+Je ziet dat alle afbeeldingen van het verblijf geen alt-tekst hebben, waardoor de gebruiker geen idee heeft wat voor afbeeldingen er zouden moeten staan. De beschrijving doet daarbij dan ook tekort, aangezien daarin maar weinig informatie over het verblijf zelf staat. 
+
 ### Hoe kan je het oplossen?
 
 * Alt-teksten toevoegen
