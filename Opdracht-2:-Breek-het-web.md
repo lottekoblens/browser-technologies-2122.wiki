@@ -40,3 +40,8 @@ Je ziet dat alle afbeeldingen van het verblijf geen alt-tekst hebben, waardoor d
 ### Hoe ziet het eruit?
 
 Wanneer ik de extensie gebruik verandert er verder niks op de website. Daarom denk ik dat er geen custom fonts worden gebruikt op de website van Airbnb.
+
+### Hoe kun je het oplossen?
+
+Als je wel gebruik maakt van custom fonts, dan moet je ervoor zorgen dat er een goede fallback is. 
+Of je kan ervoor zorgen dat je geen gebruik maakt van een custom font, maar dat je iconen bijvoorbeeld plaatst als afbeelding.
