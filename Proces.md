@@ -10,3 +10,11 @@ In opdracht 1 moesten we gaan onderzoeken wat Progressive enhancement is en daar
 
 Opdracht 2 is [hier](https://github.com/lottekoblens/browser-technologies-2122/wiki/Opdracht-2:-Breek-het-web) te bekijken. 
 In opdracht 2 moesten we kijken hoe een bepaalde website eruit zou zien als je bepaalde functionaliteiten uit zou zetten. Ik heb daarbij afbeeldingen en custom fonts uitgezet.
+
+## Week 2
+
+In week 2 kregen we uitleg over de eindopdracht en moesten we een use case kiezen. Ik heb voor deze gekozen:
+_Ik wil een enquête kunnen invullen over de minor Web Development, met verschillende antwoordmogelijkheden. Als ik de enquête niet afkrijg, wil ik later weer verder gaan met waar ik ben gebleven._
+
+Het eerste wat ik toen ging doen was het maken van een wireflow/breakdown schets. Daarbij was het van belang dat ik ging bedenken wat de core functionaliteit is en hoe deze eruit zal zien. 
+
