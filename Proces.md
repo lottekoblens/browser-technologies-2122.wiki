@@ -19,3 +19,10 @@ _Ik wil een enquête kunnen invullen over de minor Web Development, met verschil
 Het eerste wat ik toen ging doen was het maken van een wireflow/breakdown schets. Daarbij was het van belang dat ik ging bedenken wat de core functionaliteit is en hoe deze eruit zal zien. 
 
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/wireflow.jpg" width="600">
+
+### HTML
+
+Na het maken van de wireflow ben ik begonnen met de enquête maken met alleen HTML. Zodat de enquête dus zonder JavaScript en zonder CSS ingevuld kan worden. 
+
+<img src="" width="600">
+<img src="" width="600">
