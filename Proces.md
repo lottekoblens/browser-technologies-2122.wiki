@@ -24,5 +24,5 @@ Het eerste wat ik toen ging doen was het maken van een wireflow/breakdown schets
 
 Na het maken van de wireflow ben ik begonnen met de enquête maken met alleen HTML. Zodat de enquête dus zonder JavaScript en zonder CSS ingevuld kan worden. 
 
-<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/home-html.png" width="600">
-<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/vak-html.png" width="600">
+<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/home-html.png" width="300">
+<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/css-html.png" width="300">
