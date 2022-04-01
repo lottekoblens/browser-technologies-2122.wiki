@@ -31,3 +31,19 @@ Met een beetje CSS toegevoegd, ziet het er als volgt uit:
 
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/home-css.png" width="300">
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/css-css.png" width="300">
+
+### Error message
+
+Ik ben gaan proberen een eigen error message te tonen wanneer de input van het formulier invalid is. Maar ik kreeg toen het probleem dat een veld de melding bleef geven dat de waarde niet goed was (als deze eerst bij een submit fout was), terwijl deze dan wel juist was ingevuld. Dit kon ik niet oplossen. Ik heb het geprobeerd met onderstaande code:
+
+```js
+
+const elements = document.querySelectorAll('input, select, textarea');
+
+
+elements.forEach(element => element.addEventListener('invalid', function (event) {
+    if (event.target.validity.valueMissing) {
+        event.target.setCustomValidity('Vul hier de juiste gegevens in!');
+    }
+}))
+```
