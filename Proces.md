@@ -29,5 +29,5 @@ Na het maken van de wireflow ben ik begonnen met de enquête maken met alleen HT
 
 Met een beetje CSS toegevoegd, ziet het er als volgt uit: 
 
-<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/css-html.png" width="300">
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/home-css.png" width="300">
+<img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/css-css.png" width="300">
