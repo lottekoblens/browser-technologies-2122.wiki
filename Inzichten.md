@@ -1,3 +1,20 @@
+## @supports of @supports not
+
+Met @supports kan je in CSS controleren of een browser bepaalde dingen in CSS ondersteunt. Zo kan je kijken of bijvoorbeeld :focus ondersteunt wordt:
+
+```css
+@supports selector(:focus) {
+
+    input[type="text"]:focus,
+    input[type="date"]:focus,
+    textarea:focus {
+        background-color: rgb(211, 184, 230);
+    }
+}
+```
+
+Hiermee zeg je dus dat de code die in de @supports staat alleen uitgevoerd moet worden als de browser het ook daadwerkelijk ondersteunt.
+
 ## input[type="date"]
 
 input[type="date"] wordt niet op elke browser ondersteunt. Dus ben ik gaan kijken wat er dan gebeurt als het niet wordt ondersteund. De input verandert dan naar een input[type="text"]. De gebruiker kan dus nog steeds de datum invullen!
