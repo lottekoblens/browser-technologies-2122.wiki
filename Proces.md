@@ -53,3 +53,5 @@ elements.forEach(element => element.addEventListener('invalid', function (event)
 In deze week ben ik de enquête gaan testen op een Revolution telefoon. Hierbij werkte hetgeen wat ik had over het algemeen prima. Alleen de javascript waarmee ik de gebruiker de optie geef om hun antwoorden te wijzigen werkt niet. Daar ben ik toen verder naar gaan kijken. 
 
 Ook kwam ik erachter dat ```input[type="date"]``` niet op elke browser wordt ondersteund. Toen ben ik gaan kijken wat er dan gebeurt als het niet wordt ondersteund. De input verandert dan naar een input[type="text"]. De gebruiker kan dus nog steeds de datum invullen!
+
+Verder ben ik deze week tot veel inzichten gekomen, die zijn [hier]() terug te lezen.
