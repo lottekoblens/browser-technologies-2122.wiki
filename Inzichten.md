@@ -29,7 +29,7 @@ Required wordt niet in elke browser ondersteund. Dus daar moest een alternatief 
 
 ## Linear-gradient
 
-Gradients worden niet in elke browser ondersteunt. Ik gebruik overigens wel een linear-gradient voor mijn achtergrond, maar omdat deze dus niet overal wordt ondersteunt heb ik voor de achtergrond een fallback ingesteld.
+Gradients worden niet in elke browser ondersteunt. Ik gebruik overigens wel een linear-gradient voor mijn achtergrond, maar omdat deze dus niet overal wordt ondersteunt heb ik voor de achtergrond een fallback ingesteld. De background-color wordt dus overschreven door de linear-gradient, maar als linear-gradient niet wordt ondersteunt wordt gewoon de background-color gebruikt.
 
 ```css
 body {
