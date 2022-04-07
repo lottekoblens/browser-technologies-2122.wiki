@@ -21,7 +21,15 @@ input[type="date"] wordt niet op elke browser ondersteunt. Dus ben ik gaan kijke
 
 ## Feature detection JavaScript
 
-Ik begreep niet hoe feature detection werkte in JavaScript, dus heb ik daar extra uitleg over gevraagd. Ik kreeg toen de volgende website als voorbeeld: [W3 Schools](https://www.w3schools.com/html/html5_geolocation.asp). Waar het in het voorbeeld dus op neer komt, is dat er wordt gekeken of de browser een geolocation kan teruggeven. Als de browser dat ondersteunt, dan wordt de code uitgevoerd. Als de browser het niet ondersteunt, wordt er aangegeven dat de browser het niet ondersteunt.
+Ik begreep niet hoe feature detection werkte in JavaScript, dus heb ik daar extra uitleg over gevraagd. Ik kreeg toen de volgende website als voorbeeld: [W3 Schools](https://www.w3schools.com/html/html5_geolocation.asp). Waar het in het voorbeeld dus op neer komt, is dat er wordt gekeken of de browser een geolocation kan teruggeven. Als de browser dat ondersteunt, dan wordt de code uitgevoerd. Als de browser het niet ondersteunt, wordt er aangegeven dat de browser het niet ondersteunt. Zelf heb ik het op de volgende manier toegevoegd:
+
+```js
+if (document.body.classList) {
+    AnswersSelect.classList.add('show'); //only show the select when javascript works
+} else {
+    AnswersSelect.style.display = 'block';
+}
+```
 
 ## Required
 
