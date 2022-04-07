@@ -73,7 +73,7 @@ body {
 
 ## ES6
 
-ES6 wordt niet overal ondersteunt, daarom ben ik alle client side JavaScript in ES5 gaan schrijven.
+ES6 wordt niet overal ondersteunt, daarom ben ik alle client side JavaScript in ES5 gaan schrijven. Dus geen const en let gebruiken, maar var. En geen arrow functions, maar juist normale functies gebruiken.
 
 ## forEach
 
