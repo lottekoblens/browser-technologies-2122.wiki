@@ -70,3 +70,7 @@ body {
     background-attachment: fixed;
 }
 ```
+
+## ES6
+
+ES6 wordt niet overal ondersteunt, daarom ben ik alle client side JavaScript in ES5 gaan schrijven.
