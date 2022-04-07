@@ -56,6 +56,6 @@ Ook kwam ik erachter dat ```input[type="date"]``` niet op elke browser wordt ond
 
 Verder ben ik deze week tot veel inzichten gekomen, die zijn [hier](https://github.com/lottekoblens/browser-technologies-2122/wiki/Inzichten) terug te lezen.
 
-De CSS is gaandeweg ook nog een beetje verandert. 
+De CSS is gaandeweg ook nog een beetje verandert. De radiobuttons heb ik gepersonaliseerd en een mooiere styling gegeven.
 
 <img src="https://github.com/lottekoblens/browser-technologies-2122/blob/main/images/css-better.png" width="300">
