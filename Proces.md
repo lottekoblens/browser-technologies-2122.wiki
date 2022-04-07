@@ -54,4 +54,4 @@ In deze week ben ik de enquête gaan testen op een Revolution telefoon. Hierbij 
 
 Ook kwam ik erachter dat ```input[type="date"]``` niet op elke browser wordt ondersteund. Toen ben ik gaan kijken wat er dan gebeurt als het niet wordt ondersteund. De input verandert dan naar een input[type="text"]. De gebruiker kan dus nog steeds de datum invullen!
 
-Verder ben ik deze week tot veel inzichten gekomen, die zijn [hier]() terug te lezen.
+Verder ben ik deze week tot veel inzichten gekomen, die zijn [hier](https://github.com/lottekoblens/browser-technologies-2122/wiki/Inzichten) terug te lezen.
