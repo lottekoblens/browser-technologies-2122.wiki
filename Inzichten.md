@@ -74,3 +74,7 @@ body {
 ## ES6
 
 ES6 wordt niet overal ondersteunt, daarom ben ik alle client side JavaScript in ES5 gaan schrijven.
+
+## forEach
+
+forEach wordt ook niet op elke browser ondersteunt. Daarom is het beter om dan een for loop te gebruiken aangezien deze beter ondersteunt wordt. 
