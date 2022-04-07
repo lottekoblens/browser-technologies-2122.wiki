@@ -35,6 +35,29 @@ if (document.body.classList) {
 
 Required wordt niet in elke browser ondersteund. Dus daar moest een alternatief voor bedacht worden. Toen kwam ik tot de conclusie dat dat met JavaScript gedaan kan worden. In JavaScript kan je controleren of een input veld is ingevuld of niet. Als het veld niet is ingevuld dan kan je bijvoorbeeld een alert geven dat niet alle velden zijn ingevuld.
 
+```js
+const inputs = document.querySelectorAll('input')
+const textareas = document.querySelectorAll('textarea')
+const form = document.querySelector('form')
+
+const checkInputs = () => {
+    form.addEventListener('submit', (event) => {
+        inputs.forEach(input => {
+            if (input.value.length == 0) {
+                event.preventDefault()
+                alert('Nog niet alle velden zijn ingevuld');
+            }
+        })
+        textareas.forEach(textarea => {
+            if (textarea.value.length == 0) {
+                event.preventDefault()
+                alert('Nog niet alle velden zijn ingevuld');
+            }
+        });
+    })
+}
+```
+
 ## Linear-gradient
 
 Gradients worden niet in elke browser ondersteunt. Ik gebruik overigens wel een linear-gradient voor mijn achtergrond, maar omdat deze dus niet overal wordt ondersteunt heb ik voor de achtergrond een fallback ingesteld. De background-color wordt dus overschreven door de linear-gradient, maar als linear-gradient niet wordt ondersteunt wordt gewoon de background-color gebruikt.
