@@ -26,3 +26,16 @@ Ik begreep niet hoe feature detection werkte in JavaScript, dus heb ik daar extr
 ## Required
 
 Required wordt niet in elke browser ondersteund. Dus daar moest een alternatief voor bedacht worden. Toen kwam ik tot de conclusie dat dat met JavaScript gedaan kan worden. In JavaScript kan je controleren of een input veld is ingevuld of niet. Als het veld niet is ingevuld dan kan je bijvoorbeeld een alert geven dat niet alle velden zijn ingevuld.
+
+## Linear-gradient
+
+Gradients worden niet in elke browser ondersteunt. Ik gebruik overigens wel een linear-gradient voor mijn achtergrond, maar omdat deze dus niet overal wordt ondersteunt heb ik voor de achtergrond een fallback ingesteld.
+
+```css
+body {
+    background-color: #003a5e;
+    background: linear-gradient(to right top, #051937, #003a5e, #005d75, #008077, #13a165);
+    background-size: cover;
+    background-attachment: fixed;
+}
+```
